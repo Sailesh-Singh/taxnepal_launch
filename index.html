@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tax Nepal Pvt. Ltd. — Financial Services &amp; Tax Consultant</title>
+    <meta
+      name="description"
+      content="Tax Nepal Pvt. Ltd. — Financial Services and Tax Consultant in Tokha-11, Kathmandu, Nepal. Digital tax advisory portal launching soon."
+    />
+    <meta property="og:title" content="Tax Nepal Pvt. Ltd. — Coming Soon" />
+    <meta
+      property="og:description"
+      content="Financial Services and Tax Consultant in Tokha-11, Kathmandu, Nepal. Digital tax advisory portal launching soon."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas" data-testid="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- Top letterhead signature rule -->
+    <div class="letterhead-rule letterhead-rule--top" aria-hidden="true"></div>
+
+    <!-- 3-Zone Top Bar -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" aria-label="Tax Nepal Pvt. Ltd. home" class="brand-link">
+          <img
+            id="brand-logo"
+            src="/assets/logo.png"
+            alt="Tax Nepal Pvt. Ltd."
+            referrerpolicy="no-referrer"
+            class="brand-logo"
+          />
+          <span id="brand-fallback" class="brand-fallback">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 20L12 5L19 20" stroke="#7C3AED" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M12.5 20L16 12.5" stroke="#EC4899" stroke-width="3.2" stroke-linecap="round" />
+              <circle cx="18.2" cy="7.2" r="2.2" fill="#EC4899" />
+            </svg>
+            <span>Tax<span class="brand-fallback-accent">Nepal</span></span>
+          </span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="header-nav">
+          <a href="#launch">Launch</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div>
+          <button type="button" id="header-notify-btn" class="btn-primary btn-header">
+            Notify Me
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Primary Coming Soon Hero + Timer + Waitlist + Kathmandu Advisory Desk -->
+    <main id="top" class="site-main">
+      <section class="container hero-section">
+        <div class="hero-grid">
+          <div class="hero-main">
+            <p class="kicker">
+              <span>Tax Nepal Pvt. Ltd.</span>
+              <span aria-hidden="true">·</span>
+              <span>Financial Services and Tax Consultant</span>
+              <span aria-hidden="true">·</span>
+              <span>Kathmandu, Nepal</span>
+            </p>
+
+            <h1 class="hero-title">
+              Digital tax filing and advisory for Nepal, launching soon.
+            </h1>
+
+            <p class="hero-copy">
+              Our online client portal is currently in preparation. While we
+              finalize the platform, our Tokha-11, Kathmandu practice remains
+              open for corporate tax, VAT, statutory audit, and registration
+              advisory.
+            </p>
+
+            <div id="launch" class="countdown-wrap">
+              <div
+                id="countdown-timer"
+                role="timer"
+                aria-live="off"
+                aria-label="Countdown to portal launch"
+                class="countdown-grid"
+              >
+                <div class="countdown-cell">
+                  <span id="cd-days" data-testid="countdown-days" class="countdown-value">12</span>
+                  <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-cell">
+                  <span id="cd-hours" data-testid="countdown-hours" class="countdown-value">00</span>
+                  <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-cell">
+                  <span id="cd-minutes" data-testid="countdown-minutes" class="countdown-value">00</span>
+                  <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-cell">
+                  <span id="cd-seconds" data-testid="countdown-seconds" class="countdown-value">00</span>
+                  <span class="countdown-label">Seconds</span>
+                </div>
+              </div>
+              <p id="cd-caption" class="countdown-caption">
+                Target Launch · December 15, 2026 · 8:00 PM NPT (Kathmandu)
+              </p>
+            </div>
+
+            <div id="notify" class="waitlist-wrap">
+              <form id="waitlist-form" novalidate>
+                <label for="waitlist-email" class="sr-only">
+                  Email address for launch notification
+                </label>
+                <div class="waitlist-row">
+                  <input
+                    id="waitlist-email"
+                    name="email"
+                    type="email"
+                    inputmode="email"
+                    autocomplete="email"
+                    placeholder="Enter your business or personal email"
+                    aria-invalid="false"
+                    aria-describedby="waitlist-hint"
+                    class="waitlist-input"
+                  />
+                  <button type="submit" class="btn-primary btn-submit">
+                    Notify Me
+                  </button>
+                </div>
+                <p id="waitlist-hint" class="waitlist-hint">
+                  One launch-day email when client onboarding opens. No newsletters.
+                </p>
+                <p id="waitlist-error" role="alert" class="waitlist-error hidden"></p>
+              </form>
+
+              <div
+                id="waitlist-confirmation"
+                data-testid="waitlist-confirmation"
+                class="waitlist-confirmation hidden"
+              >
+                <div class="waitlist-confirm-msg">
+                  <span class="confirm-badge" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                  </span>
+                  <span>
+                    Notification scheduled for
+                    <strong id="waitlist-saved-email"></strong>.
+                  </span>
+                </div>
+                <button type="button" id="waitlist-reset-btn" class="btn-reset-email">
+                  Use another email
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside id="contact" aria-label="Direct Kathmandu office contact" class="desk-card">
+            <h2 class="desk-title">Kathmandu Advisory Desk</h2>
+            <p class="desk-subtitle">
+              Client engagements continue uninterrupted ahead of our portal launch.
+            </p>
+
+            <div class="desk-list">
+              <div class="desk-item">
+                <span class="desk-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </span>
+                <div class="desk-item-body">
+                  <p class="desk-item-label">Phone</p>
+                  <div class="desk-item-row">
+                    <a href="tel:+9779804076731" class="desk-link desk-link--mono">
+                      +977-9804076731
+                    </a>
+                    <button
+                      type="button"
+                      class="btn-copy"
+                      data-copy="+977-9804076731"
+                      aria-label="Copy phone number"
+                    >
+                      <svg class="copy-icon-idle" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                        <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                      </svg>
+                      <svg class="copy-icon-done hidden" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
+                      <span class="copy-label">Copy</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="desk-item">
+                <span class="desk-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <div class="desk-item-body">
+                  <p class="desk-item-label">Email</p>
+                  <div class="desk-item-row">
+                    <a href="mailto:taxnepal01@gmail.com" class="desk-link desk-link--truncate">
+                      taxnepal01@gmail.com
+                    </a>
+                    <button
+                      type="button"
+                      class="btn-copy"
+                      data-copy="taxnepal01@gmail.com"
+                      aria-label="Copy email address"
+                    >
+                      <svg class="copy-icon-idle" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                        <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                      </svg>
+                      <svg class="copy-icon-done hidden" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12" />
+                      </svg>
+                      <span class="copy-label">Copy</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="desk-item">
+                <span class="desk-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div class="desk-item-body">
+                  <p class="desk-item-label">Office</p>
+                  <p class="desk-address">Tokha-11, Kathmandu, Nepal</p>
+                  <p class="desk-hours">Sun – Fri · 10:00 AM – 5:30 PM NPT</p>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Single-Page Practice Overview -->
+      <section id="services" aria-label="Core practice areas" class="services-band">
+        <div class="container services-inner">
+          <div class="services-header">
+            <h2 class="services-title">Core Practice Areas</h2>
+            <p class="services-note">Available immediately via direct consultation</p>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-item">
+              <h3 class="service-heading">
+                <span class="service-index">01.</span>Corporate Tax &amp; VAT
+              </h3>
+              <p class="service-summary">
+                Monthly VAT returns, TDS reconciliation, and annual IRD income tax filings.
+              </p>
+            </div>
+            <div class="service-item">
+              <h3 class="service-heading">
+                <span class="service-index">02.</span>Audit &amp; Assurance
+              </h3>
+              <p class="service-summary">
+                Statutory financial audits, statement preparation, and compliance reviews.
+              </p>
+            </div>
+            <div class="service-item">
+              <h3 class="service-heading">
+                <span class="service-index">03.</span>Company Registration
+              </h3>
+              <p class="service-summary">
+                Business incorporation, PAN and VAT registration, and OCR filings.
+              </p>
+            </div>
+            <div class="service-item">
+              <h3 class="service-heading">
+                <span class="service-index">04.</span>Financial Advisory
+              </h3>
+              <p class="service-summary">
+                Accounting systems, cash-flow planning, and regulatory structuring.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom letterhead rule & quiet legal footer -->
+    <footer class="site-footer">
+      <div class="letterhead-rule letterhead-rule--bottom" aria-hidden="true"></div>
+      <div class="container footer-inner">
+        <p class="footer-company">
+          Tax Nepal Pvt. Ltd.
+          <span class="footer-location">· Tokha-11, Kathmandu, Nepal</span>
+        </p>
+        <p class="footer-meta">
+          <span>© <span id="footer-year">2026</span> Tax Nepal Pvt. Ltd. All rights reserved.</span>
+          <span aria-hidden="true">·</span>
+          <span>
+            Designed &amp; Developed by
+            <a
+              href="https://nepbrainlab.com.np"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-credit-link"
+            >Nepbrain Lab</a>
+          </span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="./index.js" defer></script>
+  </body>
+</html>
